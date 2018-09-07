@@ -4,7 +4,7 @@
 
 ### Data Loss
 
-As you can see in the [[setup and running|SetupGuide]] section, there is an argument called `maximum-matching-proportion` which is a safeguard for the case that you have chosen a value as removal criterion that corresponds to many rows.
+As you can see in the [[setup and running|Setup-Guide]] section, there is an argument called `maximum-matching-proportion` which is a safeguard for the case that you have chosen a value as removal criterion that corresponds to many rows.
 
 This is a very coarse filter that will only catch the worst cases where that happens. 
 So far we haven't identified a generic enough solution to catch for sure all cases where the user has made a mistake like that but there are some ideas about other safeguards (and of course new ideas are welcome, so please submit a [new issue on github][repo-issues] if you have one).
