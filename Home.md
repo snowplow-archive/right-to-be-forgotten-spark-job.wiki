@@ -11,8 +11,8 @@ From the point of view of a user deploying snowplow, this job falls under the ne
 
 In terms of data protection this implements the right of data subjects to request erasure of their data, as it is specified under Article 17 of the [GDPR][eugdpr].
 
-To find out how to setup and run it please read the [[setup and running|SetupGuide]] section.
+To find out how to setup and run it please read the [[setup and running|Setup-Guide]] section.
 
-For technical consideration please read the [[Technical documentation|TechnicalDocumentation]] section.
+For technical consideration please read the [[Technical documentation|Technical-Documentation]] section.
 
 [eugdpr]: https://www.eugdpr.org/
