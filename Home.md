@@ -1,12 +1,18 @@
-# Welcome to the **Right To Be Forgotten** (R2F) wiki
+# Welcome to the *R2F* (Right To Be Forgotten spark job) wiki
 
-This wiki has usage and technical information on the R2F job
+This wiki has usage and technical information on the R2F spark job.
 
 ## Purpose
 
-The purpose of the R2F job is to remove data pertaining to an individual that can be uniquely identified in the enriched events
- archive using one single value in a field (e.g. user_id).
+R2F is a stand-alone spark job that removes rows from the enriched events which contain specific PII identifiers.
+It is intended to enable Snowplow users to easily remove data about a specific user, when the data subject has requested it under the "right to be forgotten" rights in GDPR.
 
-It is implemented as a spark job and the current implementation is based on some important assumptions, which are: 
+From the point of view of a user deploying snowplow, this job falls under the new category of "housekeeping" jobs, which are background tasks, meant to optimise or, in this case, clean up data.
 
-1. The entire list of values, is small enough to fit in memory of every node
+In terms of data protection this implements the right of data subjects to request erasure of their data, as it is specified under Article 17 of the [GDPR][eugdpr].
+
+To find out how to setup and run it please read the [[setup and running|SetupGuide]] section.
+
+For technical consideration please read the [[Technical documentation|TechnicalDocumentation]] section.
+
+[eugdpr]: https://www.eugdpr.org/
